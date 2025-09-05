@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="icon" type="image/x-icon" href="images/world-wide-web.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo-container"><img src="images/world-wide-web.png" alt="My Logo" class="logo">Neptune</div>
+
+        <div class="drop-down">
+            <select name="users" id="users">
+                <option value="Jessica Thompson">
+                    Jessica Thompson
+                </option>
+                <option value="Lalit Tyagi">Lalit Tyagi</option>
+                <option value="Gulshan">Gulshan</option>
+                <option value="Raushan">Raushan</option>
+            </select>
+        </div>
+
+        <div class="menu">
+            <a href="#" class="home"><img src="images/home.png" alt="home" width="25" height="25">Home</a>
+            <a href="#" class="document"><img src="images/document.png" alt="home" width="25" height="25">Documents</a>
+            <a href="#" class="chat"><img src="images/chat.png" alt="home" width="25" height="25">chat with Neptune</a>
+            <a href="#" class="help"><img src="images/help.png" alt="home" width="25" height="25">Help</a>
+            <a href="#" class="setting"><img src="images/setting.png" alt="home" width="25" height="25">Settings</a>
+        </div>
+
+        <div class="contact">
+            <img src="images/phone.png" alt="contact us">
+            <b>Having trouble?</b><br>
+            Feel free to contact us and we will always help you through the process
+            <br><br>
+            <button>Contact Us</button>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="path">
+            <a href="#">Home</a> > <a href="#">Documents</a>
+        </div>
+
+        <div class="title">
+            <h1>My documents</h1>
+            <div class="search">
+                <input type="text" placeholder="search documents">
+                <button>Search</button>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <th><input type="checkbox" id="selectall" name="all" value="all"></th>
+                <th>Document Name</th>
+                <th>Status</th>
+                <th>Last modified</th>
+                <th></th>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" id="doc1" name="doc1" value="doc1"></td>
+                <td>Title of document goes here</td>
+                <td>Neeeds signing</td>
+                <td>10/22/2024</td>
+                <td><button>Sign Now</button></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" id="doc2" name="doc2" value="doc2"></td>
+                <td>Title of document goes here</td>
+                <td>Pending</td>
+                <td>10/22/2024</td>
+                <td><button>Preview</button></td>
+            </tr>
+        </table>
+
+        
+    </div>
+</body>
+</html>
